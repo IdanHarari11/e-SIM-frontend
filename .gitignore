@@ -37,5 +37,5 @@ testem.log
 Thumbs.db
 
 # Environment variables
-/.env
 .gitignore
+config.bat
